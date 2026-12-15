@@ -2,7 +2,7 @@
 
 ---
 
-## ☕ Support Developer
+## Support Developer
 
 If you find this project helpful, consider supporting the developer:
 
